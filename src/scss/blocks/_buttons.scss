@@ -1,0 +1,36 @@
+@use '../utils/utils' as *;
+
+.button {
+    display: inline-block;
+    padding: $spacing-sm $spacing-md;
+    border-radius: 4px;
+    font-weight: 600;
+    text-align: center;
+    transition: all $transition-medium;
+    cursor: pointer;
+    
+    &:focus {
+        outline: 2px solid $primary-color;
+        outline-offset: 2px;
+    }
+    
+    &--primary {
+        background-color: $primary-color;
+        color: white;
+        
+        &:hover {
+            background-color: $primary-hover;
+        }
+    }
+    
+    &--secondary {
+        background-color: white;
+        color: $secondary-color;
+        border: 1px solid $secondary-color;
+        
+        &:hover {
+            background-color: $secondary-color;
+            color: white;
+        }
+    }
+}

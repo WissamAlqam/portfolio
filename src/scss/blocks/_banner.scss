@@ -1,0 +1,78 @@
+@use '../utils/utils' as *;
+
+.banner {
+    background-color: $light-gray;
+    padding-top: 6rem;
+    padding-left: $spacing-xl;
+    padding-bottom: 3 * $line-height-base; // 3 lines of space at the bottom
+    
+    @include respond(tablet) {
+        padding-top: 5rem;
+        padding-left: $spacing-lg;
+    }
+    
+    @include respond(mobile) {
+        padding-left: $spacing-md;
+    }
+    
+    &__container {
+        @include flex-between;
+        gap: $spacing-xl;
+        
+        @include respond(tablet) {
+            flex-direction: column;
+            gap: $spacing-lg;
+        }
+    }
+    
+    &__image-container {
+        flex: 0 0 40%;
+        max-width: 400px;
+        
+        @include respond(tablet) {
+            flex: 0 0 auto;
+            max-width: 300px;
+        }
+    }
+    
+    &__image {
+        border-radius: 8px;
+        box-shadow: $shadow-lg;
+    }
+    
+    &__content {
+        flex: 1;
+    }
+    
+    &__title {
+        font-size: 2.5rem;
+        color: $dark-color;
+        margin-bottom: $spacing-md;
+        
+        @include respond(tablet) {
+            font-size: 2rem;
+        }
+        
+        @include respond(mobile) {
+            font-size: 1.75rem;
+        }
+    }
+    
+    &__text {
+        font-size: 1.125rem;
+        color: $gray-color;
+        margin-bottom: $spacing-lg;
+        max-width: 600px;
+        line-height: $line-height-base;
+    }
+    
+    &__buttons {
+        display: flex;
+        gap: $spacing-md;
+        margin-bottom: $spacing-lg; // Extra spacing before the 3-line gap
+        
+        @include respond(mobile) {
+            flex-direction: column;
+        }
+    }
+}

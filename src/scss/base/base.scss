@@ -1,0 +1,22 @@
+@use '../utils/utils' as *;
+
+@import '_resets';
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.section {
+    padding: 4rem 0;
+    
+    @include respond(tablet) {
+        padding: 3rem 0;
+    }
+    
+    @include respond(mobile) {
+        padding: 2rem 0;
+    }
+}

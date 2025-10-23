@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisam Web Development Portfolio</title>
+    <link rel="stylesheet" href="../dist/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+        <div class="header__container container">
+            <nav class="header__nav" aria-label="Main navigation">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#banner" class="header__nav-link">Home</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#projects" class="header__nav-link">Projects</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#skills" class="header__nav-link">Skills</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#resume" class="header__nav-link">Resume</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#contact" class="header__nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="header__menu-button" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="header__menu-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+    <main id="main-content">
+        <section id="banner" class="banner">
+            <div class="banner__container">
+                <div class="banner__image-container">
+                    <img src="../src/img/profile.jpg" alt="Wisam Alqam, web developer" class="banner__image">
+                </div>
+                <div class="banner__content">
+                    <h1 class="banner__title">wisam-alqam Web Development Portfolio</h1>
+                    <p class="banner__text">I'm a passionate front-end developer specializing in creating accessible,
+                        responsive websites with clean code and modern design principles.</p>
+                    <div class="banner__buttons">
+                        <a href="#projects" class="button button--primary">View My Work</a>
+                        <a href="#contact" class="button button--secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="projects__container">
+                <h2 class="projects__title">Latest Projects</h2>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <img src="../src/img/project1.jpg" alt="Ramallah Café website screenshot" class="project-card__image">
+                        <h3 class="project-card__title">Ramallah Café</h3>
+                        <p class="project-card__description">A café website showcasing hot/cold drinks, milkshakes, sweets, and sandwich menus with online ordering.</p>
+                    </article>
+                    <article class="project-card">
+                        <img src="../src/img/project2.jpg" alt="Al Wisam Rental Car System screenshot" class="project-card__image">
+                        <h3 class="project-card__title">Al Wisam Rental Car</h3>
+                        <p class="project-card__description">A complete car rental management system with vehicle inventory and reservation functionality.</p>
+                    </article>
+                    <article class="project-card">
+                        <img src="../src/img/project3.jpg" alt="Pizza Store website screenshot" class="project-card__image">
+                        <h3 class="project-card__title">Pizza Store</h3>
+                        <p class="project-card__description">An online pizza ordering platform with menu customization and delivery tracking features.</p>
+                    </article>
+                </div>
+                <div class="projects__button-container">
+                    <a href="#" class="button button--primary">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="skills__title">My Skills</h2>
+                <div class="skills__grid">
+                    <div class="skill-card">
+                        <h3 class="skill-card__title">Frontend Development</h3>
+                        <ul class="skill-card__list">
+                            <li>HTML</li>
+                            <li>CSS & Tailwind</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                            <li>React.js</li>
+                            <li>Next.js</li>
+                            <li>Redux</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card__title">Design & Prototyping</h3>
+                        <ul class="skill-card__list">
+                            <li>Figma</li>
+                            <li>UI/UX Principles</li>
+                            <li>Wireframing</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card__title">Programming & Tools</h3>
+                        <ul class="skill-card__list">
+                            <li>OOP</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card__title">Development Practices</h3>
+                        <ul class="skill-card__list">
+                            <li>Clean Code</li>
+                            <li>Responsive Design</li>
+                            <li>Performance Optimization</li>
+                            <li>Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="resume" class="resume section">
+            <div class="container">
+                <h2 class="resume__title">My Resume</h2>
+                <div class="resume__content">
+                    <p>View my complete resume to learn more about my professional experience, education, and technical skills.</p>
+                    <a href="../src/img/Wisam Alqam_Front End Developer _CV.pdf" 
+                    class="button button--primary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View/Download My Resume
+                 </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="contact__title">Get In Touch With Me</h2>
+                <div class="contact__content">
+                    <p>I'm currently available for full-time remote positions</p>
+
+                    <div class="contact__info">
+                        <p><strong>Email:</strong> wissamalqam18@gmail.com</p>
+                        <p><strong>Phone:</strong>+972 56-905-2605</p>
+                        <p><strong>Location:</strong> Ramallah,Palestine</p>
+                    </div>
+
+                    <a href="https://www.linkedin.com/in/wisam-alqam/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="contact__social-link">
+                    <svg class="contact__social-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                       <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    Connect on LinkedIn
+                 </a>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__copyright">&copy; Wisam Alqam 2025. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../dist/main.js"></script>
+</body>
+
+</html>
